@@ -1,21 +1,30 @@
-import { BookOpen, Phone, Mail, MapPin, Facebook, Instagram, Youtube } from 'lucide-react';
+import {
+  BookOpen,
+  Phone,
+  Mail,
+  MapPin,
+  Facebook,
+  Instagram,
+  Youtube,
+} from "lucide-react";
 
 const quickLinks = [
-  { label: 'Home', href: '#home' },
-  { label: 'About Us', href: '#about' },
-  { label: 'Courses', href: '#courses' },
-  { label: 'Gallery', href: '#gallery' },
-  { label: 'Contact', href: '#contact' },
+  { label: "Home", href: "#home" },
+  { label: "About Us", href: "#about" },
+  { label: "Courses", href: "#courses" },
+  { label: "Gallery", href: "#gallery" },
+  { label: "Contact", href: "#contact" },
 ];
 
-const PHONE = '+919990958388';
-const PHONE_DISPLAY = '+91 9990958388';
-const EMAIL = 'brightclassesbysulekhaverma@gmail.com';
-const ADDRESS = '7th Floor, Krishna Provami, Nikhil, New Delhi';
+const PHONE = "+919309160817";
+const PHONE_DISPLAY = "+91 93091 60817";
+const EMAIL = "brightclassesbysulekhaverma@gmail.com";
+const ADDRESS =
+  "1st Floor, Euro School, PALASH PLUS, 103, Kaspate Wasti Rd, opp. Gold Gym, Wakad, Pune, Maharashtra 411057";
 
 export default function Footer() {
   const handleNav = (href: string) => {
-    document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
+    document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
@@ -25,21 +34,29 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <div className="flex items-center gap-3 mb-4">
-              <img src="/Logo.jpg" alt="Bright Classes Logo" className="h-12 w-auto bg-white rounded-md p-0.5" />
+              <img
+                src="/Logo.jpg"
+                alt="Bright Classes Logo"
+                className="h-12 w-auto bg-white rounded-md p-0.5"
+              />
               <div>
-                <p className="font-bold text-white text-[15px]">Bright Classes</p>
+                <p className="font-bold text-white text-[15px]">
+                  Bright Classes
+                </p>
                 <p className="text-slate-400 text-[11px]">by Sulekha Verma</p>
               </div>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed max-w-xs mb-5">
-              Expert coaching for CBSE, ICSE, IGCSE &amp; IB students from Class 1 to 12. Building bright futures through conceptual learning and personalised attention since 2017.
+              Expert coaching for CBSE, ICSE, IGCSE &amp; IB students from Class
+              1 to 12. Building bright futures through conceptual learning and
+              personalised attention since 2017.
             </p>
             {/* Social */}
             <div className="flex gap-3">
               {[
-                { Icon: Facebook, label: 'Facebook', href: '#' },
-                { Icon: Instagram, label: 'Instagram', href: '#' },
-                { Icon: Youtube, label: 'YouTube', href: '#' },
+                { Icon: Facebook, label: "Facebook", href: "#" },
+                { Icon: Instagram, label: "Instagram", href: "#" },
+                { Icon: Youtube, label: "YouTube", href: "#" },
               ].map(({ Icon, label, href }) => (
                 <a
                   key={label}
@@ -55,9 +72,11 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-semibold text-white text-sm mb-4 tracking-wide">Quick Links</h4>
+            <h4 className="font-semibold text-white text-sm mb-4 tracking-wide">
+              Quick Links
+            </h4>
             <ul className="space-y-2.5">
-              {quickLinks.map(link => (
+              {quickLinks.map((link) => (
                 <li key={link.href}>
                   <button
                     onClick={() => handleNav(link.href)}
@@ -72,23 +91,33 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="font-semibold text-white text-sm mb-4 tracking-wide">Contact Info</h4>
+            <h4 className="font-semibold text-white text-sm mb-4 tracking-wide">
+              Contact Info
+            </h4>
             <ul className="space-y-3">
               <li className="flex items-start gap-3">
                 <Phone className="w-4 h-4 text-blue-400 flex-shrink-0 mt-0.5" />
-                <a href={`tel:${PHONE}`} className="text-slate-400 hover:text-blue-400 text-sm transition-colors duration-200">
+                <a
+                  href={`tel:${PHONE}`}
+                  className="text-slate-400 hover:text-blue-400 text-sm transition-colors duration-200"
+                >
                   {PHONE_DISPLAY}
                 </a>
               </li>
               <li className="flex items-start gap-3">
                 <Mail className="w-4 h-4 text-blue-400 flex-shrink-0 mt-0.5" />
-                <a href={`mailto:${EMAIL}`} className="text-slate-400 hover:text-blue-400 text-sm transition-colors duration-200 break-all">
+                <a
+                  href={`mailto:${EMAIL}`}
+                  className="text-slate-400 hover:text-blue-400 text-sm transition-colors duration-200 break-all"
+                >
                   {EMAIL}
                 </a>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-blue-400 flex-shrink-0 mt-0.5" />
-                <span className="text-slate-400 text-sm leading-relaxed">{ADDRESS}</span>
+                <span className="text-slate-400 text-sm leading-relaxed">
+                  {ADDRESS}
+                </span>
               </li>
             </ul>
           </div>
@@ -99,7 +128,9 @@ export default function Footer() {
           <p className="text-slate-500 text-xs text-center sm:text-left">
             &copy; 2026 Bright Classes by Sulekha Verma. All rights reserved.
           </p>
-          <p className="text-slate-600 text-xs">Est. 2017 &middot; New Delhi, India</p>
+          <p className="text-slate-600 text-xs">
+            Est. 2017 &middot; Pune, Maharashtra
+          </p>
         </div>
       </div>
     </footer>
