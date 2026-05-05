@@ -11,7 +11,7 @@ function App() {
   return (
     <div className="min-h-screen bg-white">
       <Navbar />
-      <main>
+      <main className="max-w-screen overflow-hidden">
         <Hero />
         <About />
         <Courses />
