@@ -61,7 +61,7 @@ export default function Hero() {
     <section
       id="home"
       ref={ref}
-      className="relative min-h-[100dvh] flex items-center pt-24 pb-12 lg:pt-32 overflow-hidden bg-gradient-to-br from-slate-50 via-blue-50/40 to-white"
+      className="relative min-h-screen flex items-center pt-24 pb-12 lg:pt-32 overflow-hidden bg-gradient-to-br from-slate-50 via-blue-50/40 to-white"
     >
       {/* Background decoration */}
       <div className="absolute inset-0 pointer-events-none">
